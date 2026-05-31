@@ -1,0 +1,14 @@
+configuration {
+    modi: "drun,run";
+    font: "JetBrainsMono Nerd Font 11";
+    show-icons: true;
+    icon-theme: "Papirus";
+    display-drun: "  Apps";
+    display-run: "  Run";
+    drun-display-format: "{name}";
+    location: 0;
+    disable-history: false;
+    hide-scrollbar: true;
+}
+
+@theme "~/.config/rofi/neon.rasi"
